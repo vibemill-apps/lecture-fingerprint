@@ -80,7 +80,7 @@ export default function LocalListenPage() {
   }, [audioUrl]);
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 text-slate-100">
+    <div className="min-h-screen bg-gradient-to-br from-slate-950 via-slate-900 to-indigo-950 text-slate-200">
       <main className="mx-auto max-w-2xl px-4 py-8 sm:px-6 lg:px-8">
         {/* Tight header */}
         <header className="mb-9 flex items-start gap-4">
