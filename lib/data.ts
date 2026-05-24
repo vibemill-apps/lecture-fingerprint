@@ -73,3 +73,4 @@ export const sampleFingerprints: FingerprintMatch[] = [
 export function generateEmptyDatabase(): { courses: FingerprintMatch[] } {
   return { courses: [] };
 }
+// fix later
