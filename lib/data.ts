@@ -75,3 +75,4 @@ export function generateEmptyDatabase(): { courses: FingerprintMatch[] } {
 }
 // fix later
 // works
+// fix later
